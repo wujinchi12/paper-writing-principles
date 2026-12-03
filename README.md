@@ -1,0 +1,44 @@
+# 学术论文写作原理
+
+把一次真实的课程论文辅导过程，抽象成可复用的写作原理。**只有方法，没有具体论文的内容。**
+
+## 内容
+
+| 文件 | 讲什么 |
+|---|---|
+| [SKILL.md](SKILL.md) | 总入口：七步流程 + 三条底线 |
+| [01-constraint-extraction](references/01-constraint-extraction.md) | 把作业要求翻译成可检查的硬约束清单 |
+| [02-topic-selection](references/02-topic-selection.md) | 用小切口咬住材料内部的矛盾 |
+| [03-launch-principle](references/03-launch-principle.md) | 发布会原则九条：只强化优势，不写过程 |
+| [04-evidence-discipline](references/04-evidence-discipline.md) | 引证要么可核验，要么删掉 |
+| [05-argument-architecture](references/05-argument-architecture.md) | 每段承担明确职责，含"排除替代解释" |
+| [06-defensive-writing-audit](references/06-defensive-writing-audit.md) | 逐处指出防御性写作，最小改动 |
+| [07-deliverable-engineering](references/07-deliverable-engineering.md) | 在不改动模板抬头的前提下安全落笔 |
+
+## 三条底线
+
+1. **抬头零改动** —— 机构模板的固定部分一个字都不动
+2. **引证可核验** —— 核不了的删掉，不用"大概""可能"
+3. **不替代作者** —— 产出骨架与判据，成稿由作者本人重写并承担
+
+## 适用
+
+- 期末论文、课程论文、小论文、读书报告
+- 已有稿件的防御性写作审计
+- 引证核验与降级处理
+- 在固定模板中交付成稿
+
+## 不适用
+
+- 需要实验设计、数据采集的实证研究（本 skill 只管写作侧）
+- 文学创作、散文、抒情文本
+
+## 用法
+
+按 `SKILL.md` 的七步顺序，每步只读对应的一份文件。不要一次全读。
+
+## 关于作者
+
+把作者当有判断力的合作者：缺材料就直说缺什么，发现自己的错误主动报出并修掉；真实弱点明确告知，但不写进正文。两件事分开做。
+
+> 若作业或机构明令禁止 AI 生成内容，遵守该规定高于本 skill 的任何写作技巧。
