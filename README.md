@@ -60,3 +60,9 @@
 <img src="assets/reward-qr.jpg" alt="赞赏码" width="280">
 
 赞赏纯属自愿，所有内容可自由使用、修改、分发。
+
+## 许可与版本
+
+- 许可证：[MIT](LICENSE) —— 可自由使用、修改、分发，保留版权声明即可
+- 更新日志：[CHANGELOG.md](CHANGELOG.md)
+- 当前版本：v1.1.0
