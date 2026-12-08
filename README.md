@@ -17,6 +17,19 @@
 | [05-argument-architecture](references/05-argument-architecture.md) | 每段承担明确职责，含"排除替代解释" |
 | [06-defensive-writing-audit](references/06-defensive-writing-audit.md) | 逐处指出防御性写作，最小改动 |
 | [07-deliverable-engineering](references/07-deliverable-engineering.md) | 在不改动模板抬头的前提下安全落笔 |
+| [08-ai-tell-removal](references/08-ai-tell-removal.md) | 去掉 AI 腔：匀称排比、套话、空转，与减字数同向 |
+| [09-reading-detection-reports](references/09-reading-detection-reports.md) | 读查重与 AIGC 报告：把总百分比拆回到句子 |
+
+## 案例
+
+[`cases/`](cases/) 下是两次真实审计的完整记录，只有审计动作与改法，不含论文内容。
+
+| 案例 | 改了几处 | 保留了几处 |
+|---|---|---|
+| [A：以实物为尺子](cases/A-object-as-ruler.md) | 5 | 5 |
+| [B：程序史](cases/B-procedure-history.md) | 3（共 24 字） | 4 |
+
+两份案例都指向同一件事：**"看着像防御性写作"的句子，有一半其实是论据。** 机械删"只/只能"会把文章拆掉。
 
 ## 三条底线
 
@@ -65,4 +78,4 @@
 
 - 许可证：[MIT](LICENSE) —— 可自由使用、修改、分发，保留版权声明即可
 - 更新日志：[CHANGELOG.md](CHANGELOG.md)
-- 当前版本：v1.1.0
+- 当前版本：v1.2.0
