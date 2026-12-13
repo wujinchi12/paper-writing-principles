@@ -19,17 +19,21 @@
 | [07-deliverable-engineering](references/07-deliverable-engineering.md) | 在不改动模板抬头的前提下安全落笔 |
 | [08-ai-tell-removal](references/08-ai-tell-removal.md) | 去掉 AI 腔：匀称排比、套话、空转，与减字数同向 |
 | [09-reading-detection-reports](references/09-reading-detection-reports.md) | 读查重与 AIGC 报告：把总百分比拆回到句子 |
+| [10-launch-vs-ai-voice](references/10-launch-vs-ai-voice.md) | 发布会原则与去 AI 腔的分层：03 管立场，08 管节奏 |
 
 ## 案例
 
-[`cases/`](cases/) 下是两次真实审计的完整记录，只有审计动作与改法，不含论文内容。
+[`cases/`](cases/) 下是三次真实审计的完整记录，只有审计动作与改法，不含论文内容。
 
 | 案例 | 改了几处 | 保留了几处 |
 |---|---|---|
 | [A：以实物为尺子](cases/A-object-as-ruler.md) | 5 | 5 |
 | [B：程序史](cases/B-procedure-history.md) | 3（共 24 字） | 4 |
+| [C：按发布会原则写完被检测判红](cases/C-launch-then-detected.md) | 全部句法层 | 论证骨架未动 |
 
-两份案例都指向同一件事：**"看着像防御性写作"的句子，有一半其实是论据。** 机械删"只/只能"会把文章拆掉。
+前两份案例指向同一件事：**"看着像防御性写作"的句子，有一半其实是论据。** 机械删"只/只能"会把文章拆掉。
+
+案例 C 指向另一件事：**按发布会原则写出来的漂亮短句，正好是去 AI 腔那一节的头号特征。** 两节作用在不同层级，必须分两遍做。
 
 ## 三条底线
 
@@ -57,6 +61,7 @@
 - **从零写** → 七步全走
 - **体检旧稿** → 只走第 4 步（证据）和第 6 步（自审）
 - **只要题目** → 只走第 2 步
+- **跑完检测** → 先读 09 判断报告，再按 08 改，两节冲突时看 10
 
 ## 关于作者
 
@@ -78,4 +83,4 @@
 
 - 许可证：[MIT](LICENSE) —— 可自由使用、修改、分发，保留版权声明即可
 - 更新日志：[CHANGELOG.md](CHANGELOG.md)
-- 当前版本：v1.2.1
+- 当前版本：v1.3.0
