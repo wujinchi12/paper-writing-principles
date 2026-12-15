@@ -162,6 +162,7 @@
 | `cases/B-procedure-history.md` | 案例：程序史论文，改 3 处共 24 字 |
 | `cases/C-launch-then-detected.md` | 案例：按发布会原则写完，检测判了 51.5% |
 | `cases/D-two-headers-one-body.md` | 案例：一份正文，填好抬头版与空白版 |
+| `cases/E-reverse-zone-rewrite.md` | 案例：前部 0%、中后部显著，只改标红段 |
 
 ## 不适用
 
