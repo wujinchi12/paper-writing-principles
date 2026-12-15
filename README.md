@@ -31,7 +31,7 @@
 | [B：程序史](cases/B-procedure-history.md) | 3（共 24 字） | 4 |
 | [C：按发布会原则写完被检测判红](cases/C-launch-then-detected.md) | 全部句法层 | 论证骨架未动 |
 | [D：一份正文两份抬头](cases/D-two-headers-one-body.md) | 不涉及改文 | 正文两版完全一致 |
-| [E：反着判红区间改](cases/E-reverse-zone-rewrite.md) | 2 处（中后部两段） | 前部 0% 一字未动 |
+| [E：反着判红区间改](cases/E-reverse-zone-rewrite.md) | 2 处（中后部两段） | 前部 0% 一字未动；复测 51.8% → 0.0% |
 
 前两份案例指向同一件事：**"看着像防御性写作"的句子，有一半其实是论据。** 机械删"只/只能"会把文章拆掉。
 
@@ -89,4 +89,4 @@
 
 - 许可证：[MIT](LICENSE) —— 可自由使用、修改、分发，保留版权声明即可
 - 更新日志：[CHANGELOG.md](CHANGELOG.md)
-- 当前版本：v1.5.0
+- 当前版本：v1.5.1
